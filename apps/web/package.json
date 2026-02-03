@@ -27,7 +27,7 @@
     "@nuxt/image": "^2.0.0",
     "@nuxt/scripts": "^0.13.2",
     "@nuxt/ui": "^4.4.0",
-    "@nuxtjs/seo": "3.2.2",
+    "@nuxtjs/seo": "3.4.0",
     "@pinia/nuxt": "^0.11.3",
     "@standard-schema/spec": "^1.0.0",
     "@turborepo-saas-starter/shared-types": "workspace:*",
