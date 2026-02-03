@@ -42,7 +42,7 @@
     "@japa/assert": "^4.0.1",
     "@japa/plugin-adonisjs": "^4.0.0",
     "@japa/runner": "^4.2.0",
-    "@swc/core": "1.11.24",
+    "@swc/core": "1.15.11",
     "@turborepo-saas-starter/eslint-config": "workspace:*",
     "@types/better-sqlite3": "^7.6.13",
     "@types/luxon": "^3.7.1",
