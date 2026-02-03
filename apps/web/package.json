@@ -42,7 +42,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
-    "lucide-vue-next": "^0.487.0",
+    "lucide-vue-next": "^0.563.0",
     "nuxt": "^4.3.0",
     "nuxt-og-image": "^5.1.13",
     "nuxt-security": "^2.5.1",
